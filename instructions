@@ -1,0 +1,23 @@
+# Orbit Zero
+
+Orbit Zero is a turn-based console game written in C++17. Pilot a ship through a meteorite field, collect crystals, and survive 45 turns across three difficulty levels.
+
+## Build and run
+
+With GCC or MinGW, run this command from the project folder:
+
+```sh
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o orbit-zero
+```
+
+Run `./orbit-zero` on Linux or macOS, or `.\orbit-zero.exe` on Windows. The game uses the C++ standard library.
+
+## Controls
+
+- **A + Enter** moves one column left.
+- **D + Enter** moves one column right.
+- **Enter** stays in the same column and advances one turn.
+- **Q + Enter** quits the game.
+- **Y + Enter** starts another round at the end of a game.
+
+The board shows your ship as **A**, meteorites as **O**, and crystals as **\***. Objects fall one row each turn. Each turn you survive earns 10 points, and each crystal earns 25 points. A meteorite collision ends the game and marks the impact with **X**. Survive all 45 turns to win.
